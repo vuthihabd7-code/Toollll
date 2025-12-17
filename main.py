@@ -170,3 +170,12 @@ async def get_prediction():
 
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+# ===== FIX NOT FOUND =====
+
+@app.get("/")
+def root():
+    return {"status": "API OK"}
+
+@app.get("/api/his")
+async def his():
+    return await get_prediction()
