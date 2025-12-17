@@ -1,4 +1,4 @@
-
+from mau_cau_1000 import predict
 from fastapi import FastAPI, HTTPException
 import httpx
 from collections import Counter
@@ -179,3 +179,6 @@ def root():
 @app.get("/api/his")
 async def his():
     return await get_prediction()
+@app.get("/api/his")
+def his():
+    return {"result": predict()}

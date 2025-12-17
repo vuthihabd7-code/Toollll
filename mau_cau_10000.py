@@ -9998,3 +9998,6 @@
 9998. TTXTXTXXXTXTXX - X
 9999. TXTTTTTTXXXXXX - T
 10000. TXXTTTXXTTTXTT - T
+# mau_cau_10000.py
+def predict():
+    return "Tài"
