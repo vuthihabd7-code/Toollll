@@ -1,4 +1,4 @@
-from mau_cau_1000 import predict
+from mau_cau_10000 import predict
 from fastapi import FastAPI, HTTPException
 import httpx
 from collections import Counter
